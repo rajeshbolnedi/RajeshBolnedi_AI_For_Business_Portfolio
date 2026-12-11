@@ -74,3 +74,12 @@ Project 7 Chapter 16: Natural Language Processing<br>
 </p>
 
 [Link to Project on Google](https://drive.google.com/drive/folders/12gs2RK14AOIDlFreXj8VBmsTWlwG_sgw?usp=sharing)
+
+Notebooks in this repository:<br>
+[Project 1 Chapter 1: Machine Learning Review](projects/Project%201%20Chapter%201%20-%20Machine%20Learning%20Review.pdf)<br>
+[Project 2 Chapter 3: Classification](projects/Project%202%20Chapter%203%20-%20Classification.ipynb)<br>
+[Project 3 Chapter 5: Support Vector Machines](projects/Project%203%20Chapter%205%20-%20Support%20Vector%20Machines.ipynb)<br>
+[Project 4 Chapter 6: Decision Trees](projects/Project%204%20Chapter%206%20-%20Decision%20Trees.ipynb)<br>
+[Project 5 Chapter 8: Dimensionality Reduction](projects/Project%205%20Chapter%208%20-%20Dimensionality%20Reduction.ipynb)<br>
+[Project 6 Chapter 10: Artificial Neural Networks](projects/Project%206%20Chapter%2010%20-%20Artificial%20Neural%20Networks.ipynb)<br>
+[Project 7 Chapter 16: Natural Language Processing](projects/Project%207%20Chapter%2016%20-%20Natural%20Language%20Processing.ipynb)<br>
