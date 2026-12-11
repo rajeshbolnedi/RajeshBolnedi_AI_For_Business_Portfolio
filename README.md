@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # Applied AI Solutions for Business and Technology<br>
 
@@ -68,11 +68,9 @@ Project 7 Chapter 16: Natural Language Processing<br>
 ## Link to the Project Notebooks:<br>
 
 <p align="center">
-  <a href="https://PUT_YOUR_GOOGLE_DRIVE_FOLDER_LINK_HERE">
+  <a href="https://drive.google.com/drive/folders/12gs2RK14AOIDlFreXj8VBmsTWlwG_sgw?usp=sharing">
     <img src="https://img.shields.io/badge/Google%20Drive-Open%20Project%20Folder-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Google Drive folder" />
   </a>
 </p>
 
-[Link to Project on Google](https://PUT_YOUR_GOOGLE_DRIVE_FOLDER_LINK_HERE)
-
-> Replace the Drive URL after the `AI_For_Business` folder is shared as **Anyone with the link**.
+[Link to Project on Google](https://drive.google.com/drive/folders/12gs2RK14AOIDlFreXj8VBmsTWlwG_sgw?usp=sharing)
